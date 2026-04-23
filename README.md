@@ -8,7 +8,7 @@
 
 ## Live Dashboard
 
-🔗 [View the Looker Studio Dashboard](https://datastudio.google.com/reporting/9b3bb30b-a994-4170-a9c2-6e6fa9973c0e) ← replace with your link
+🔗 [View the Looker Studio Dashboard](https://datastudio.google.com/reporting/9b3bb30b-a994-4170-a9c2-6e6fa9973c0e)
 
 ---
 
